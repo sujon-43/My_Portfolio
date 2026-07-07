@@ -1,0 +1,172 @@
+*{
+padding: 0;
+margin: 0;
+font-family: "Open Sans", sans-serif;
+}
+image{
+    max-width: 1%;
+}
+/* universal selector */
+header{
+ background-color: rgb(255, 255, 255);
+}
+.common_button{
+    background-color: #FD6E0A;
+    padding: 6px 15px;
+    border-radius: 7px;
+    font-weight: bold;
+    color: white;
+    font-size: 9px;
+    border: none;
+    cursor: pointer;
+    }
+
+    .outline_button{
+    background-color:white;
+    padding: 6px 15px;
+    border-radius: 7px;
+    font-weight: bold;
+    color:orange;
+    font-size: 9px;
+    border: 1px solid orange;
+    cursor: pointer;
+    }
+    .container{
+         max-width: 1000px;
+    margin: auto;
+    }
+nav{
+   
+    display: flex;
+    justify-content: space-between;
+   
+    padding: 15px 0px;
+    
+}
+.logo{
+    font-weight: bold;
+    font-size: 40px;
+}
+.logo-o{
+    color: #FD6E0A;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+
+}
+ul li a{
+    text-decoration: none;
+}
+/* Hero section style */
+.heroparentroot{
+background-color: #eeeae8;
+}
+.heroparent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+  
+}
+
+.hero-left-p1{
+    font: size 25px; ;
+    font-weight: bold;
+}
+
+.hero-left h2{
+    font-size: 45px;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+/* About parent */
+.About-parent{
+background-color: #eeeae8;
+margin: 30px auto;
+border-radius: 10px;
+padding: 30 px;
+text-align: center;
+}
+.About-parent p{
+    margin: 10px 0;
+}
+.About-box-parent{
+    display: flex;
+    justify-content: space-between;
+}
+/* .About-box-parent .box{
+ background-color: #eeeae8;
+} */
+
+.what-i-do-parent{
+background-color: #eeeae8;
+margin: 30px auto;
+border-radius: 10px;
+padding: 30px;
+text-align: center;
+
+}
+.what-i-do-card-container{
+  margin-top: 20px;
+  
+  display: flex;
+  justify-content: space-between; 
+  gap: 10px;
+ 
+  
+}
+.what-i-do-card{
+    border: 2px solid black;
+    border-radius: 8px;
+    text-align: left;
+    font size: 10px;
+    
+}
+
+/* my-amazing photo */
+.my-amazing-parent{
+    text-align: center;
+    /* display: flex; */
+    justify-content: center;
+   
+}
+.gallery{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,0fr);
+    gap: 5px;
+  
+
+}
+.gallery img{
+    object-fit: cover;
+}
+footer {
+   display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;       
+    padding: 70px 210px;           
+    gap: 50px;                      
+    background-color: #FFF8F4;     
+    font-family: sans-serif;
+}
+
+footer form input{
+   border: none;
+    background-color: aliceblue;
+    padding: 6px 10px;
+    border-radius: 8px;
+    display: block;
+    margin: 8px;
+    width: 100%;
+
+}
+.last{
+    max-width: 380px;
+}
